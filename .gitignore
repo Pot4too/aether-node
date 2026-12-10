@@ -58,3 +58,6 @@ ENV/
 
 # Editors
 .idea/
+
+# Personal assembly exports (iPad), regenerate from KiCad
+/hardware/assembling-cirrus/

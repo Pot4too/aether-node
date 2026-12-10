@@ -6,7 +6,6 @@ WINDOW 3 8 40 Top 2
 WINDOW 39 8 64 Top 2
 SYMATTR Prefix X
 SYMATTR Value AP2112K_33
-SYMATTR ModelFile /Users/alex/Library/CloudStorage/OneDrive-Personal/Uni/aether-node/hardware/AP2112K_33.sub
 SYMATTR SpiceLine Vset=3.3 Rdo=0.42 Gm=30 Ilim=0.8 Iq=55u
 PIN -64 -16 LEFT 8
 PINATTR PinName VIN

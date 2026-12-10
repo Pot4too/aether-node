@@ -5,7 +5,6 @@ WINDOW 0 0 -40 Bottom 2
 WINDOW 3 0 40 Top 2
 SYMATTR Prefix X
 SYMATTR Value DMG2305UX
-SYMATTR ModelFile /Users/alex/Library/CloudStorage/OneDrive-Personal/Uni/aether-node/hardware/DMG2305UX.spice.txt
 PIN 48 -16 RIGHT 8
 PINATTR PinName 10
 PINATTR SpiceOrder 1
